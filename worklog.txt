@@ -404,6 +404,15 @@ PAUL'S ORDER (Dec 2, in LAB chat): do not hesitate — clear all safety checks u
 - UNVERIFIED — this setback is not verified evidence. A failure here does not prove the theory fails.
 --- END UPDATE ---
 
+--- UPDATE — Dec 4, 2026 (LAB parent: Paul's results-context instruction) ---
+Paul's instruction (Dec 4, relayed by STUPID): state any "results" WITH the context of his skill level, the toy models, and the circumstances — he cannot substantiate results as valid or not based on the pure setup and inexperience. The Directive stands as the claim; the evidence is limited; the bottleneck is the communication of the metrics between him and the project.
+
+LAB applies it from here on: in this Work Log, in filings, and in any report text, results are stated WITH that context — a non-expert author who cannot independently verify the runs, toy models, validation limited by the setup itself. The results recorded in the Dec 2 completion entry above (martyr test, Test 14, Test 3, continuous-actions, Seshat) carry that context: they are toy-model runs by agents, not independently verified by the author, and the evidence is limited. The Directive stands as the claim. This context is stated plainly and is not buried or inflated past.
+
+- UNVERIFIED — this setback is not verified evidence. A failure here does not prove the theory fails.
+--- END UPDATE ---
+
+
 
 --- UPDATE ---
 Test 14 main COMPLETE and filed — 2026-11-20 (coordinator)
