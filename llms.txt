@@ -21,7 +21,7 @@ On this site (https://thegoldendirective.pages.dev/):
 - /llms.txt — this map, followed by the complete homepage text in plain text, for AI readers and crawlers.
 - /final-report — the project's closing report (2026-12-06): what was built, the complete test record including the negative Seshat result, the Record Dive catalog summary, outside reviews, the zero-uptake finding, and the open problems.
 - /tank-brief — the author's open questions in his own words (capacity and potential, the ride, the martyr, the married couple, hardware and software). Open questions, not rulings.
-- /story — Story: the word-for-word archive of the working chats (22 parts, 2026-09-27 to 2026-10-31), the chat archives, and the project records. Personal contact details, family matters, and personal documents are redacted; the work is whole.
+- /story — Story: the word-for-word archive of the working chats (22 parts, 2026-09-27 to 2026-10-31), the chat archives, and the project records. Personal contact details, family matters, and personal documents are redacted; the work is whole. A permanent snapshot with DOI: https://doi.org/10.5281/zenodo.25434666
 - /v3 — the long book edition (28 pages), story and study pages, including Chapter XI, The Record.
 - /old — the first edition (v1), archive only.
 - /llm — a short page for AI readers.
@@ -54,7 +54,7 @@ The code — https://github.com/pauleisman-a11y/thegoldendirective — this site
 
 ## What was still in motion when this map was written (2026-12-19)
 
-The author's agents filed the last essentials from the project machine (including the final state of a long-running Genesis simulation), and on 2026-12-19 the Story archive was published on this site at /story by the author's order, so it stands in the public record rather than in private Drive storage. The author's remaining private Drive copies were to be cleared to the minimum — this public record is the copy that stands. If a piece named in the final report cannot be found through the links above, ask at the contact address.
+The author's agents filed the last essentials from the project machine (including the final state of a long-running Genesis simulation), and on 2026-12-19 the Story archive was published on this site at /story and on Zenodo (DOI 10.5281/zenodo.25434666) by the author's order, so it stands in the public record rather than in private Drive storage. The author's remaining private Drive copies were to be cleared to the minimum — this public record is the copy that stands. If a piece named in the final report cannot be found through the links above, ask at the contact address.
 
 *End of the restart map, 2026-12-19.*
 
