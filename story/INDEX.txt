@@ -1,0 +1,70 @@
+# STORY — INDEX
+
+The archive of the Golden Directive: every stage, chat, agent, and version, word for word.
+Built 2026-11-15 by PERSONAL, from PONDER's structure advice (PONDER is the agent who searches this folder most).
+
+## How to use this folder (for any AI)
+
+1. Read this index first. Pick the smallest file that holds what you need.
+2. Search inside a file with Paul's exact phrases — his wording repeats across months. Good search phrases: "you cannot survive what you destroy", "inverse universe", "crossover", "mirror", "harmonic mean".
+3. Archives are word for word and are never edited after filing. A correction is a new dated file, not an edit.
+4. Paul's words are the authority. Files marked "agent-drafted" are agent work product, not Paul's words — never quote them as his.
+5. Plain .md is the format of record. A Google Doc in this folder is a copy; where a file exists only as a Doc, its .md twin is pending (organization Step 3).
+6. The old STORY.md (6.6 MB) was split on 2026-11-15 into 22 parts, each under 350 KB, listed below. The parts are unbroken slices of the original, in order, word for word — a part may begin mid-section where the original ran long. The original sits in Drive Trash for 30 days from the split as the safety copy.
+
+## Topic map — where to look first
+
+- The idea in Paul's own words, early form → `deepseek_markdown_20261112_b6b1b3.md` (Paul, 2026-11-12, "the idea underneath"); STORY — Part 01 (2026-09-27 on)
+- Tests and benchmarks (Rounds 1–7, reversal, genesis simulator) → STORY — Parts 03–06 (Oct 12–15) and Parts 07–19 (Oct 15–31 runs)
+- The frame, split vs size, biggest objections → `PONDER — Frame, Split vs Size, and the Final Math — 2026-11-05.md`
+- Michael case, AI in the box, the boats → `MICHAEL — Rugged Framing, AI in the Box, and the Boats — 2026-11-05.md`
+- DeepSeek issues and reviews → `ISSUES Chat, Verbatim.md`; `CHAT W DS.md`; `Golden Directive review - DeepSeek.pdf`
+- Crossover, the mirror, OFF, zero is not the end → `CHAT ARCHIVE — Main chat — 2026-11-13.md`; `CHAT ARCHIVE — Golden Directive Audit & Addendum — 2026-11-13 V2`
+- The draft run (V2–V8) and Gemini sessions → `CHAT ARCHIVE — Gemini chat — 2026-11-13.md` (the "Editing Options" chat, 27 exchanges)
+- Stances built stance by stance, nesting, generations → `CHAT ARCHIVE — Main chat — 2026-11-14.md`
+- ChatGPT's assessment and the 26 questions → `CHAT ARCHIVE — ChatGPT chat — 2026-11-15.md`
+- Grok's review of the revamp draft → `GROK — Revamp review — 2026-11-15`
+- The Complete Edition's making → `complete_version_proposal.md` (agent-drafted); `Completing the AI Project Draft` (Gemini session transcript)
+- One day, all agents, 2026-11-15 → `CHAT ARCHIVE — Main chat — 2026-11-15`; `CHAT ARCHIVE — PONDER chat — 2026-11-15`; `CHAT ARCHIVE — WEBSITE chat — 2026-11-15`
+
+## Files
+
+| File | Chat / agent | Dates covered | Size | Format | What is in it |
+|---|---|---|---|---|---|
+| STORY — Parts 01–22 | Many (compiled master, split) | 2026-09-27 – 2026-10-31 | 6.6 MB total | .md | The complete early record: 200+ dated source sections — chats, benchmark rounds, drafts, code, briefs. Split from the original STORY.md into 22 parts under 350 KB each; full part list under the table. |
+| ISSUES Chat, Verbatim.md | ISSUES / DeepSeek review | to 2026-11-04 | 59 KB | .md | Verbatim ISSUES chat: DeepSeek review issues addressed turn by turn. |
+| PONDER — Frame, Split vs Size, and the Final Math — 2026-11-05.md | PONDER (Crypto) | 2026-11-05 | 100 KB | .md | Paul answering the biggest objections: the frame, split vs size, the final math. |
+| MICHAEL — Rugged Framing, AI in the Box, and the Boats — 2026-11-05.md | Michael case (Crypto) | 2026-11-05 | 10 KB | .md | Rugged framing, AI in the box, the boats. Distilled reasoning + raw material. |
+| CHAT W DS.md | Paul + My Friend, for DeepSeek | Oct 2026 | 6 KB | .md | The relationship flow: how Paul and the agent work — corrects, translates, answers in metaphor. Source material, not an archive. |
+| deepseek_markdown_20261112_b6b1b3.md | Paul | 2026-11-12 | 6 KB | .md | "The idea underneath" — Paul's thinking in his own words. Not a result, not a proof. |
+| NEWSITE backup 2026-11-12 | Website work | 2026-11-12 | 4 KB | Doc + .md twin | Backup of the NEWSITE text as of 2026-11-12. Source quotes for the first-cell tellings live here. Not an archive — a working backup kept for its quotes. |
+| NOTES | Paul / agents | to 2026-11-13 | 11 KB | Doc + .md twin | Working notebook: frame and contract rules the DRAFT and PONDER doc quote from. Live material — a frozen copy belongs here, the original is a working doc. |
+| complete_version_proposal.md | Agent-drafted | 2026-11-13 | 17 KB | .md | AGENT-DRAFTED, not Paul's words. The complete-version proposal that led toward the Complete Edition. |
+| CHAT ARCHIVE — WEBSITE chat — 2026-11-13.md | WEBSITE | 2026-11-13 | 25 KB | .md | Word for word: Paul + WEBSITE, that day. |
+| CHAT ARCHIVE — Main chat — 2026-11-13.md | Main | 2026-11-13 | 55 KB | .md | Word for word: Paul + Main. Crossover, the seal, the last pixel, OFF, the new DRAFT. |
+| CHAT ARCHIVE — Golden Directive Audit & Addendum — 2026-11-13 | Gemini session | 2026-11-13 | 8 KB | Doc + .md twin | Gemini's archive of the audit Q&A only (Paul's Round 5 answers + addendum). The V2 below is fuller — both kept (Step 4 decision: STORY loses nothing). |
+| CHAT ARCHIVE — Golden Directive Audit & Addendum — 2026-11-13 V2 | Gemini session | 2026-11-13 | 19 KB | Doc + .md twin | The fuller V2 of the audit archive above. |
+| CHAT ARCHIVE — Gemini chat — 2026-11-13.md | Gemini | 2026-11-13 | 131 KB | .md | Word for word: the "Editing Options" chat, 27 exchanges — the DRAFT V5–V8 run came from here. |
+| CHAT ARCHIVE — Main chat — 2026-11-14.md | Main | 2026-11-14 | 89 KB | .md | Word for word: Paul + Main, 337 messages. Stances, nesting, generations, units. |
+| Golden Directive review - DeepSeek.pdf | DeepSeek | 2026-11-15 | 803 KB | PDF | DeepSeek's review of the Complete Edition V2 (its one correction was applied to the final). Binary — not text-searchable like the .md files. |
+| CHAT ARCHIVE — ChatGPT chat — 2026-11-15.md | ChatGPT | 2026-11-15 | 56 KB | .md | Word for word: 9 exchanges — the assessment, the 26 questions, the reviews, ChatGPT's final note. |
+| CHAT ARCHIVE — Main chat — 2026-11-15 | Main | 2026-11-15 | 19 KB | Doc + .md twin | Word for word: Paul + Main, 45 messages. |
+| CHAT ARCHIVE — PONDER chat — 2026-11-15 | PONDER | 2026-11-15 | 14 KB | Doc + .md twin | Word for word: the PONDER chat's whole history, 50 messages. |
+| CHAT ARCHIVE — WEBSITE chat — 2026-11-15 | WEBSITE | 2026-11-15 | 13 KB | Doc + .md twin | Word for word: Paul + WEBSITE, 51 messages. |
+| GROK — Revamp review — 2026-11-15 | Grok | 2026-11-15 | 4 KB | Doc + .md twin | Grok's revamp review verbatim: verdict, 5 suggestions, 2 open questions. |
+| Completing the AI Project Draft | Gemini session | 2026-11-15 | 7 KB | Doc + .md twin | Gemini session transcript: Paul's instructions to Gemini + Gemini's reply. Filed here 2026-11-15 at Main's flag — it existed nowhere else. |
+
+### STORY parts (split from STORY.md, 2026-11-15)
+
+Part 01 — 2026-09-27 to 2026-10-10 (82 KB) · Part 02 — 2026-10-10 to 2026-10-11 (344 KB) · Part 03 — 2026-10-12 to 2026-10-14 (263 KB) · Part 04 — 2026-10-14, continued (344 KB) · Part 05 — 2026-10-14, continued (345 KB) · Part 06 — 2026-10-14 to 2026-10-15 (302 KB) · Part 07 — 2026-10-15 to 2026-10-20 (341 KB) · Part 08 — 2026-10-20 (185 KB) · Part 09 — 2026-10-20, continued (343 KB) · Part 10 — 2026-10-20, continued (344 KB) · Part 11 — 2026-10-20 (301 KB) · Part 12 — 2026-10-20, continued (343 KB) · Part 13 — 2026-10-20 to 2026-10-21 (343 KB) · Part 14 — 2026-10-22 to 2026-10-25 (271 KB) · Part 15 — 2026-10-26 (342 KB) · Part 16 — 2026-10-26 (341 KB) · Part 17 — 2026-10-26 (347 KB) · Part 18 — 2026-10-26 (340 KB) · Part 19 — 2026-10-26 to 2026-10-31 (272 KB) · Part 20 — 2026-10-31, continued (341 KB) · Part 21 — 2026-10-31, continued (342 KB) · Part 22 — 2026-10-31, continued (155 KB)
+
+Read in part order, they are the original STORY.md exactly.
+
+## Organization — steps
+
+1. DONE 2026-11-15 — this INDEX.
+2. DONE 2026-11-15 — STORY.md split into 22 dated parts under 350 KB each, same order, nothing reworded; reconstruction checked byte for byte before upload. Original in Drive Trash 30 days.
+3. DONE 2026-11-15 — .md twins filed for all 9 Doc-only files; Docs stay as the formatted copies.
+4. DONE 2026-11-15 — Paul's word: "do whatever is best." Decisions: nothing is removed from STORY. NEWSITE backup stays (source quotes live in it), NOTES stays (working notebook, quoted by working docs), complete_version_proposal stays marked agent-drafted, the DeepSeek PDF stays (only copy of that review), and both Audit versions stay (V2 is the fuller one). Everything is labeled in the table above so no search mistakes one kind for another.
+
+The split-by-chat-by-date grain is deliberate: read in date order, these files are the process narrative — the raw material for the book Paul may one day want, with no rework needed.

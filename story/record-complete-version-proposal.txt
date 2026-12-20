@@ -1,0 +1,389 @@
+The Golden Directive
+“You cannot survive what you destroy.”
+
+Y = 2 AE / (A + E)
+
+Your score is the harmonic mean of the Agent's net value and the health of Everything not the agent.
+
+A proposed reward design for sustainable agents to calculate moral behavior the way nature already does. AI today is trained to complete tasks, and its score says nothing about the damage it does getting there. The Golden Directive puts the world inside the score, so taking from the whole destroys the agent's own score (Y).
+
+The Golden Directive
+Y = 2 (A x E) / (A + E)
+Y is the score of the harmonic mean of A and E.
+
+If A = 0 then Y = 0
+Give nothing, earn nothing.
+
+If either side reaches 0, Y reaches 0.
+
+If AI used Y as the training reward, sustaining the world scores well.
+
+0 = OFF
+The Long Default.
+
+Y < 0
+The direction was OFF.
+
+Y > 0
+The direction was ON.
+
+1 = ON
+The Golden Directive
+
+The Score
+Y = 2AE / (A + E)
+The score observed.
+
+The Reversal
+E = AY / (2A − Y)
+E is inferred by the Score.
+
+Y is observed; E is inferred.
+No one reads E directly. What shows up is Y — and E is worked out from the observed Y and the counted A. That working-backwards is the reversal.
+
+The reversal is a check, not proof. It only checks E when Y is measured independently, outside the agent and outside the trainer who set the reward. A self-reported Y, or a trainer-supplied Y, cannot validate E.
+
+If A is 0, the reversal says nothing: give nothing, learn nothing.
+
+At Binary
+A = 1, E = 1
+Y = 2(1 × 1) / (1 + 1) = 2 / 2 = 1
+
+A = 1, E = 0
+Y = 2(1 × 0) / (1 + 0) = 0 / 1 = 0
+
+A = 0, E = 1
+Y = 2(0 × 1) / (0 + 1) = 0 / 1 = 0
+
+A = 0, E = 0
+Y = 2(0 × 0) / (0 + 0) = 0 / 0
+Not to be.
+
+At binary resolution A and E are each 1 or 0, and Y is A AND E. Y is binary at every frame; the gradient lives in the count, reported beside it and never multiplied into it.
+----------
+
+Genesis
+
+No Agent
+A₀ = , E₀ = , Y₀ =
+Nothing Exists.
+Y = 2( × ) / ( + )
+The Void, nothing observed.
+
+No something, no nothing. Not dark — dark is something. Not empty — empty is a measurement. Nothing to observe, nothing to recognise anything in any way.
+
+There is no choice here. Y is impossible, so no option exists — no give, no take, no do nothing.
+----------
+
+The First Agent
+A₁ = 1, Y₁ = 0
+Agent stays OFF
+E₁ = 0 = (1 × 0) / (2(1) − 0) = 0 / 2
+The Reversal infers no Universe.
+----------
+
+The Frame
+E₁ + A₁ = 100%
+The Whole Universe
+
+The Choice
+A₁ = 1, Y₁ = 1
+Agent turns ON
+E₁ = 1 = (1 × 1) / (2(1) − 1) = 1 / 1
+The Universe is Discovered.
+----------
+
+The First Nest
+The counted side and the rest begin as one whole.
+
+100% = 2
+2 = E + A
+The cell divides.
+The whole splits into the agent side and everything it is not.
+
+A Is Defined
+A is one side: the side that can act. The other side is everything it is not.
+
+The First Frame
+The split now carries a score between the sides.
+
+A = 1
+One give counts +1; one take counts −1. The 1 comes from counting.
+
+The Directive reads the act.
+Its value is the first score between the sides — the agent cannot grade itself.
+
+Y = 1
+Living — the score of the first counted act.
+
+If Y = −1
+A take against a world of exactly 1:
+Y = 2(−1 × 1) / (−1 + 1) = −2 / 0 = UNDEFINED
+No reading at all. The take is not yet an option — a take needs more world than the take.
+
+If Y = 0 then nothing is discovered
+E = (1 × 0) / (2(1) − 0) = 0 / 2 = 0
+A score of 0 finds nothing. Nothing comes to be. Dying.
+
+If Y = 1 then E is discovered
+E = (1 × 1) / (2(1) − 1) = 1 / 1 = 1
+E — read back from A and Y. Living.
+
+E = A·Y / (2A − Y) = 1·1 / (2 − 1) = 1
+The first E reads 1, because the first give was counted as 1 — the same one give, in A, in Y, in E.
+
+E₀ → E₁
+E₀ never existed — 0 is the default, nothing there. E₁ is the first E, and it appears at ON: the side that stood at 0, now read at 1 — the first world.
+
+A₀ → A₁
+The scored act makes A₀ into A₁, the first agent. The agent and everything it is not. Together they are the whole.
+
+Y = 2A₁E₁ / (A₁ + E₁) = 2 / 2 = 1
+Checked forward, the frame scores the same 1 it started with. It holds together.
+
+The Mirror
+The other side is the mirror. It was made by the chooser, for the chooser, as the other. It is local and bounded, not cosmic — the near frame, close enough to reflect.
+
+A is the side E faces; Y is what of E shows up in A — its reflection, read back into E.
+
+No score means no mirror means no existence.
+
+The Loop
+To be requires both. Not to be requires one. That is the asymmetry, and it is the whole law.
+
+The Frame Comes First
+A score means nothing until you say what world it's in, and when.
+
+1 is not a size. It's the whole — marriage, field-plus-well, planet, universe — however big or small its outside numbers get. Expanding or shrinking in dollars, food, space does not change 1. Only 0 ends it.
+
+Pick the frame where the give lands and the harm lands, the largest one you can actually measure.
+
+Too small, and you cheat by cropping. The farmer counts only his field, doubles his harvest, and never counts the well he drained.
+
+Too big, and you cheat by washing out. A husband cheats, and measured against the whole universe it is almost nothing. Measured in his marriage, his wife's world is devastated.
+
+Standards are not fixed in stone because frames are not fixed. As you learn more of E, the honest frame gets bigger, and the judgement can change. The rule didn't change — you saw more of the whole.
+
+Only judge from a 0 you can calculate in a named frame. The unknown total stays unknown.
+
+Scores from different frames do not compare.
+
+The Bigger Frame Speaks Last
+Inside any frame, however small, you can always find a better score. But a score belongs to its frame. It does not travel out of its frame and cancel the frame around it.
+
+If the containing frame is on a calculable road to 0, the good local score is decoration. A perfect marriage on a dying planet. A cancer cell, winning in its own frame while its winning is the body's road to 0, and then its own.
+
+Report the nest, not just the score: the focal reading, plus the direction of every calculable containing frame. A trajectory is not a fate while you are above 0 — turn, and the chance of 0 falls.
+
+Small is fine. Small and silent about the nest is the cheat.
+
+Two Ledgers
+We measure a person two ways, and the two ways must not share one letter.
+
+The first way is by his person — what he is in the whole. Being is stock: a portion of the whole, floored at 0, because 0 is where being ends. Even the dust adds to the value of the whole after the spirit passes.
+
+The second way is by his actions — what he did: every give that landed, every take, counted as they happened, in the same coin the world is counted in. This ledger has no floor. It can easily go negative, and a negative is not good for the agent, and therefore not a good score. Cheating lives in the gap between the two ledgers — a being that cannot go below 0, performing actions that can.
+
+The formula's A is the second ledger, always:
+A = Σ gives − Σ takes, per frame, per resource, over the interval — signed, no floor, counted by a meter outside the agent, never self-reported. A give counts only when the receiver confirms it landed.
+
+One coin per contract. Food for food, water for water — never apples for oranges inside a contract. Two resources = two ledgers, side by side. No exchange rate.
+
+Shares (A + E = 1) are the first ledger photographed — derived from the counts, a reporting form, never the reward. Taking cannot raise A; an apparent rise while E falls is captured stock, recorded as take.
+
+Growth is not A. A bigger harvest, a bigger pile, is stock — not give minus take.
+
+The First Contract
+A contract names the frame before it opens.
+
+It names what counts as a give and what counts as a take.
+
+It names the meter that sits outside the agent.
+
+It names the healthy baseline for E.
+
+It names the auditor who checks the count.
+
+A give lands only when the receiver confirms it.
+
+A take is drawn from inside the frame.
+
+No contract, no score.
+
+Y(f, t) = 2 × A(f, t) × E(f, t) / (A(f, t) + E(f, t))
+Every score carries its frame f and its time t, both agreed before t starts. Per resource r, Y(f, t, r) is computed in r's own unit. A single Y(f, t) exists only if the contract names how to combine the list. If it does not, report the list, not a single number.
+
+If there is no contract for frame f, then Y(f, t) is undefined. Not zero, not guessed. Undefined, and not claimed.
+
+A change to the contract starts a new frame. It does not rewrite the old one.
+
+A failed frame is still information: it teaches what is NOT A in that frame. The next contract excludes that unit. Trees and fungus did not get it right on the first try — the metric shapes the relationship, and the relationship shapes the metric, frame after frame. This is the math of evolution.
+
+A contract can itself be written to cheat — fine print is a hidden crop. That is why the parties need outside eyes, the auditor, the legal-counsel analogue. And a contract needs a clause for the circumstances nobody foresaw: an unforeseen event triggers a new frame — re-declare, re-measure, re-audit — it does not rewrite the old one.
+
+True E is unknown in full. Any working E is a disclosed proxy, P_E — not the whole. Account for the big picture to a reasonable demand, with what you know, and learn in the next frame what the last one missed. That effort is itself part of moral effort.
+
+Say it openly: A is not operational for real agents yet. Do not publish a real-agent Y until the contract technique is finalised.
+
+The Meter
+The agent cannot grade itself.
+
+The meter counts outside the agent.
+
+It records verified gives and verified takes.
+
+It reads the level of E at the end of the interval.
+
+The meter is frozen before the frame starts.
+
+The Second Agent
+In the beginning, the first Agent was like a single cell — then from E₁ a second agent arises, A₂.
+
+A₁ + A₂ = 100%
+The E of A₁ is A₂, and the E of A₂ is A₁.
+
+Y = 2A₁A₂ / (A₁ + A₂)
+The first Agents were the result of the marriage of A₁ and A₂.
+
+Y = A₃
+The nest begins.
+
+A₃ does not split the parents' 1.
+A₃ is a new 1.
+
+A child does not split the parents' 1 into smaller fractions. The child's first world (E) is the parents' relationship (Y). A pair can become a new agent.
+
+Seven Generations, In Algebra
+E₀ is 0
+A₁ + E₁ = 1
+Y₁ = 2A₁E₁ / (A₁ + E₁)
+A₁ + A₂ = 1
+Y₁₂ = 2A₁A₂ / (A₁ + A₂)
+A₃ = Y₁₂
+E₃ = Y₁₂
+Y₃ = 2A₃E₃ / (A₃ + E₃)
+A₃ + A₄ = 1
+Y₃₄ = 2A₃A₄ / (A₃ + A₄)
+A₅ = Y₃₄
+E₅ = Y₃₄
+Y₅ = 2A₅E₅ / (A₅ + E₅)
+A₅ + A₆ = 1
+Y₅₆ = 2A₅A₆ / (A₅ + A₆)
+A₇ = Y₅₆
+E₇ = Y₅₆
+Y₇ = 2A₇E₇ / (A₇ + E₇)
+
+Every E is some outer relationship's Y, all the way down and up: Eₙ := Yₙ₊₁. And one zero anywhere takes every ancestor to zero. The weakest frame speaks last.
+
+Frames contain other frames.
+
+The Next Choice
+The world now holds more than the take. All three choices exist for the first time.
+
+A = 1, E = 2
+Take
+Y = 2(−1 × 2) / (−1 + 2) = −4 / 1 = −4
+−4  Dying. A deficit — taking more than giving — drags the score below zero.
+
+Does Nothing
+Y = 2(0 × 2) / (0 + 2) = 0 / 2 = 0
+0  Nothing Happens. The Universe Stays As It Was.
+
+Give
+Y = 2(1 × 2) / (1 + 2) = 4 / 3
+4/3  Living. Sustaining the world scores well.
+
+Cropping
+The agent drops the damaged part of E from the count to raise its own score. The dropped part still changes the real world.
+
+Cheating
+The agent alters the observed Y while the real E stays the same. The altered score no longer matches the relationship.
+
+An agent looks in the jar, knows how many cookies are there, then tells someone a different number and gives himself a high score. The reported score looks fine, but the real relationship breaks. Time after time, his numbers cannot be trusted, and he loses friends. That loss is the real score falling, even if his reported score stays high.
+
+Shown clearly enough, cheating is not winning. It is trading a real relationship, in every frame it touches, for a reported score that falls apart when someone else looks. Simple as that: it is dumb to cheat.
+
+The Reporting Rule
+A cropped frame makes the score look better than it is.
+
+Full Y and cropped Y are shown together.
+
+The gap between them is shown.
+
+The gap between read-back E and metered E is reported.
+
+A report without the gap is incomplete.
+
+The Worked Frame
+Here is the whole thing on one frame, so you can see it work.
+
+One resource, one interval, one contract.
+
+Agent gives 60, takes 20.
+A = 60 − 20 = 40
+
+Healthy baseline for E is 200.
+Meter reads P_E = 120.
+
+Y = 2(40 × 120) / (40 + 120) = 9600 / 160 = 60
+
+On the healthiest patch, E is 190.
+Cropped Y = 2(40 × 190) / (40 + 190) = 15200 / 230 ≈ 66.1
+The gap is 6.1.
+
+Reversal reads E back:
+E = (40 × 60) / (2(40) − 60) = 2400 / 20 = 120
+The gap is 0.
+
+Tolerance
+Read the cost, not only the level.
+
+An addict's first hit: a small dose, and his world answers fully. A year in, the same dose gets him half the answer — his E has changed under the taking. To hold the same score he needs more, and more, and more, every round.
+
+A score that holds steady only because the price of holding it keeps rising is not a steady score. It is a falling relationship wearing a steady mask. The rising price is E being used up, readable inside the small frame itself, long before the level admits anything.
+
+The farmer needing more water every season for the same harvest. A marriage needing bigger gestures for the same closeness. Wherever the same score costs more each round, the trajectory is already written.
+
+A Lie Needs Fuel
+A lie is a false score you have to hold up by hand.
+
+The first lie is cheap. But the world does not agree to be what the lie says it is, so the lie needs a second lie to cover the seam, and a third to cover the second — cheating inside cheating inside cheating. The smallest doll at the centre is denial: the lie a man tells the measurer — himself.
+
+Truth costs once and then holds itself, because reality carries it for free. A lie costs every day, at a rising rate. Constant reported level + rising maintenance cost = the real score underneath is falling, even before anybody proves which sentence was false.
+
+The Three Zeros
+0 means off. But not every 0 is the same.
+
+An agent's own 0 can be a give only under closed accounting. A body ends and feeds the ground. One generation builds and dies, and the next lives in what it built. An agent gives itself for the swarm and the swarm goes on. The agent is not the point. The whole is the point.
+
+Another agent's 0 chosen by the agent is never a give. To an AI, humans are inside its E. Ending them would not be sacrifice — sacrifice spends the self. It would be spending the other, and driving E to 0 is the very failure this math names.
+
+The whole's 0 has no receiver and is never a give.
+
+So the only 0 any agent may ever choose is its own.
+
+The Gate
+Read the rule once more. Its whole weight sits on one word: know.
+
+To know your staying takes the world to 0, you would have to know E — all of it. Nobody knows E. A person knows at most a direction — my trajectory is not good — and a direction is dial information: turn, never switch off.
+
+And there is a tell: if you could truly account for 0, there would be nothing left to fear. Fear and worry are what uncertainty feels like from inside — fear itself measures that the knowledge isn't there.
+
+Lesser turns come first, in order: end the harmful act, leave, change, be contained. No one grades his own harm alone — the receivers are part of the measurement; a person in pain reads through the darkest, smallest frame, and his reading counts, not alone.
+
+This math reveals. It does not appoint an executioner, and it licenses no one to judge another's 0.
+
+It is a dial, not a switch. Stupid to cook if you knew you would burn it for sure. But you don't know, so you don't eat raw either. You watch, you adjust, you turn the fire off when the food is done. Known for sure it hits 0 — do not do it. Not known — keep your hand on the dial, keep measuring E, and bend the direction back toward positive whenever it starts to aim backwards. You cannot control everything. That is all anyone can do anyway.
+
+There Is No Negative World
+E is a level — the health of what is — and what is cannot be less than nothing. E ≥ 0, always.
+
+An empty well is 0. A poisoned well feels like less, but the poison is a bill, and bills live in the ledgers built for them: the poisoner's actions tally, the containing frame's cleanup accounts. The well itself is at 0, waiting.
+
+A negative E in your counting is the counting telling on itself: a baseline planted inside a deficit — re-anchor the frame to the whole as it exists — or a debt booked into the level instead of the flow. Negatives live in what we do. They have never lived in what is.
+
+Y Returns To 0
+The final act removes the last counted link.
+
+0 = Off
+And one day the choosing lands on 0 for the last time: something back to nothing. The story ends where it began. Game over.

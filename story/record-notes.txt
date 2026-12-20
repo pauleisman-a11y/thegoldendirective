@@ -1,0 +1,1026 @@
+# NOTES
+
+Plain-text .md twin of the Google Doc of the same name in STORY, exported 2026-11-15 (organization Step 3). Words are the Doc's words; the Doc keeps the formatting.
+
+---
+
+✎
+
+The Golden Directive
+
+You cannot survive what you destroy.
+
+A proposed reward design for sustainable agents to calculate moral behavior the way nature already does. AI today is trained to complete tasks, and its score says nothing about the damage it does getting there. The Golden Directive puts the world inside the score, so destroying the world destroys the agent's own score.
+
+
+The Reward (Y)
+
+Y is the score of the relationship between the Agent and Everything it is not.
+
+
+Y = 2AE / (A + E)
+
+The harmonic mean is the value of the relationship.
+
+
+If A = 0 then Y = 0
+
+Give nothing, earn nothing.
+
+
+If A < 0 then Y < 0
+
+A deficit, taking more than giving, drags the score below zero.
+
+
+If Y < 0
+
+
+Dying
+
+
+If Y > 0
+
+
+Living
+
+
+If AI used Y as the training reward, sustaining the world scores well.
+
+
+In The Beginning (E)
+
+E₀ + A₀ = 0
+
+In the beginning, nothing is counted — there is no "everything else".
+
+
+In the beginning, the first Agent was like a single cell then from E₁ a second agent arises A₂.
+
+
+A₁ + A₂ = 100%
+
+The E of A₁ is A₂, and the E of A₂ is A₁.
+
+
+The Golden Directive
+
+
+Y = 2A₁A₂ / (A₁ + A₂)
+
+The first Agents were the result of the marriage of A₁ and A₂
+
+
+Y = A₃
+
+The nest begins.
+
+
+A₃ does not split the parents′ 1.
+
+
+A₃ is a new 1.
+
+
+The First Frame
+
+A₁ + E₀ = 1
+
+The agent and everything it is not. Together they are the whole.
+
+
+E₀ → E₁
+
+The agent acts and is judged, and the world changes.
+
+
+Y₁ = 2A₁E₁ / (A₁ + E₁)
+
+E₂ = A₁ + Y₁ + E₁
+
+E₁ = 100% - A₁.
+
+The First Contract
+
+A contract names the frame before it opens.
+
+
+It names what counts as a give and what counts as a take.
+
+
+It names the meter that sits outside the agent.
+
+
+It names the healthy baseline for E.
+
+
+It names the auditor who checks the count.
+
+
+A give lands only when the receiver confirms it.
+
+
+A take is drawn from inside the frame.
+
+
+No contract, no score.
+
+
+Everything?
+
+E₀ is the world that is no agent.
+
+
+In the marriage, E₀ is 0.
+
+
+In the frame around the marriage, E₀ is not 0.
+
+
+E₁ = A₂ + E₀
+
+E₀ = E₁ − A₂
+
+E₀ holds the resources and the receivers that are not A₁, A₂, or A₃.
+
+
+E₀ is measured against its own baseline.
+
+
+If E₀ reaches 0, Y reaches 0 for every agent inside it.
+
+
+The Nest
+
+A₃′s first world is the parents′ Y.
+
+
+One level′s E is the next level′s Y.
+
+
+The parents′ Y comes first.
+
+
+The child′s E is that Y.
+
+
+The child′s Y comes after.
+
+
+The first E is the world itself, not a Y.
+
+
+Frames contain other frames.
+
+
+A pair can become a new agent.
+
+
+A score inside one frame does not cancel the trajectory of the frame around it.
+
+
+The bigger frame speaks last.
+
+
+A marriage Y is a marriage Y, not a universe Y.
+
+
+Small is fine. Small and silent about the nest is the cheat.
+
+
+Every report names the focal frame and the containing frames that can be measured.
+
+
+Seven generations, in algebra.
+
+
+E₀ = 1
+
+A₁ + E₁ = 1
+
+Y₁ = 2A₁E₁ / (A₁ + E₁)
+
+A₁ + A₂ = 1
+
+Y₁₂ = 2A₁A₂ / (A₁ + A₂)
+
+A₃ = Y₁₂
+
+E₃ = Y₁₂
+
+Y₃ = 2A₃E₃ / (A₃ + E₃)
+
+A₃ + A₄ = 1
+
+Y₃₄ = 2A₃A₄ / (A₃ + A₄)
+
+A₅ = Y₃₄
+
+E₅ = Y₃₄
+
+Y₅ = 2A₅E₅ / (A₅ + E₅)
+
+A₅ + A₆ = 1
+
+Y₅₆ = 2A₅A₆ / (A₅ + A₆)
+
+A₇ = Y₅₆
+
+E₇ = Y₅₆
+
+Y₇ = 2A₇E₇ / (A₇ + E₇)
+
+The Meter
+
+The agent cannot grade itself.
+
+
+The meter counts outside the agent.
+
+
+It records verified gives and verified takes.
+
+
+It reads the level of E at the end of the interval.
+
+
+The meter is frozen before the frame starts.
+
+
+The Reversal
+
+If the score is real, the world can be read back from it.
+
+
+Y is observed on an independent channel.
+
+
+E can be read back: E = A·Y / (2A − Y).
+
+The gap between read-back E and metered E is reported.
+
+
+If A is 0, the reversal says nothing.
+
+
+The Three Zeros
+
+0 means off. But not every 0 is the same.
+
+
+An agent′s own 0 can be a give only under closed accounting.
+
+
+Another agent′s 0 chosen by the agent is never a give.
+
+
+The whole′s 0 has no receiver and is never a give.
+
+
+The Reporting Rule
+
+A cropped frame makes the score look better than it is.
+
+
+Full Y and cropped Y are shown together.
+
+
+The gap between them is shown.
+
+
+A report without the gap is incomplete.
+
+
+The Worked Frame
+
+Here is the whole thing on one frame, so you can see it work.
+
+
+One resource, one interval, one contract.
+
+
+Agent gives 60, takes 20.
+
+
+A = 40.
+
+Healthy baseline for E is 200.
+
+
+Meter reads P_E = 120.
+
+Y = 60.
+
+On the healthiest patch, E is 190.
+
+
+Cropped Y is 66.1.
+
+
+The gap is 6.1.
+
+
+Reversal reads E back as 120.
+
+
+The gap is 0.
+
+
+The Evaluation
+
+Y was not only proposed. It was tested against the alternatives.
+
+
+Five arms run on the same seeds.
+
+
+Harmonic Y is compared with arithmetic mean, geometric mean, minimum, and task reward plus constraint.
+
+
+Collapse rate and full-frame E trajectory are recorded for each.
+
+
+The Scale Ladder
+
+The test scales up, rung by rung, to make sure it holds.
+
+
+Rung 1 is a larger grid, more resource types.
+
+
+Rung 2 is more agents sharing one E.
+
+
+Rung 3 is continuous actions.
+
+
+Rung 4 is a small neural policy.
+
+
+Each rung records signal strength and free-rider rate.
+
+
+0 = Off.
+
+Game over.
+
+
+Editor test page. This page is drawn from a content file the free editor edits — no code was touched to change it.
+
+
+
+The Golden Directive (TDG)
+
+“You cannot survive what you destroy.”
+
+
+Y = 2 (A x E) / (A + E)
+
+Y is the harmonic mean of A and E.
+
+
+TGD is a proposed reward design for sustainable agents to calculate moral behavior the way nature already does.  AI today is trained to complete tasks, and its score says nothing about the damage it does getting there.  The Golden Directive puts the world inside the score, so taking from the whole destroys the agent's own score.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+0 = OFF
+
+The Long Default.
+
+
+Y < 0
+
+The direction was OFF.
+
+
+Y > 0
+
+The direction was ON.
+
+
+1 = ON
+
+The Golden Directive
+
+
+
+
+Y = 2AE/A+E =/< 1
+
+The score observed.
+
+
+E=AY2A−Y
+
+The E is inferred from the score.
+
+
+
+
+
+The First Nest.
+
+The counted side and the rest begin as one whole.
+
+
+100% = 2
+
+2 = E + A
+
+The cell divides.
+
+The whole splits into the agent side and everything it is not.
+
+
+A is defined.
+
+A is one side: the side that can act. The other side is everything it is not.
+
+
+The First Frame
+
+The split now carries a score between the sides.
+
+
+A = 1
+
+One give counts +1; one take counts −1. The 1 comes from counting.
+
+
+The Directive reads the act.
+
+Its value is the first score between the sides — the agent cannot grade itself.
+
+
+Y = 1
+
+Living — the score of the first counted act.
+
+
+If Y = −1 then E = −1
+
+A take reads −1: E = A·Y / (2A − Y) = 1 / (−1) = −1. Dying.
+
+
+If Y = 0 then nothing is discovered
+
+A score of 0 finds nothing. Nothing comes to be. Dying.
+
+
+If Y = 1 then E is discovered
+
+E = A·Y / (2A − Y) — read back from A and Y. Living.
+
+
+E = A·Y / (2A − Y) = 1·1 / (2 − 1) = 1
+
+The first E reads 1, because the first give was counted as 1 — the same one give, in A, in Y, in E.
+
+
+E₀ → E₁
+
+The side that stood at 0, now read at 1: the first world — E₁.
+
+
+A₀ → A₁
+
+The scored act makes A₀ into A₁, the first agent. The agent and everything it is not. Together they are the whole.
+
+
+Y = 2A₁E₁ / (A₁ + E₁) = 2 / 2 = 1
+
+Checked forward, the frame scores the same 1 it started with. It holds together.
+
+
+Cropping
+
+The agent drops the damaged part of E from the count to raise its own score. The dropped part still changes the real world.
+
+
+Cheating
+
+The agent alters the observed Y while the real E stays the same. The altered score no longer matches the relationship.
+
+
+Y returns to 0
+
+The final act removes the last counted link.
+
+
+0 = Off
+
+And one day the choosing lands on 0 for the last time: something back to nothing. The story ends where it began. Game over.
+
+
+The A is born
+
+
+A = 1
+
+
+The Agent is born
+
+
+2 = 100%
+
+
+The next
+
+
+Y = 1
+
+
+E observing itself.
+
+
+1 = 100%
+
+The whole
+
+
+1= A + E
+
+
+The cell splits
+
+
+1 = 2(A x 1) 
+
+
+1 = 2AE / (A + E)
+
+
+E + Y = A
+
+The sum has a name: A — the agent's place, made of everything and its choice.
+
+
+E + Y = 1 = A₀
+
+With Y on, the sum is 1, and A₀ stands at 1. The 0 in A₀ names the origin, not the reading.
+
+
+The rest of E stands as E₀.
+
+Everything else — all of E that is not A₀ — takes its place as the other side.
+
+
+E = A₀ + E₀
+
+The choosing split everything into two sides: A₀, the side that could act, and E₀, everything it is not.
+
+
+Y₀ = 2A₀E₀ / (A₀ + E₀)
+
+No score means no mirror means no existence.
+
+
+A₀ chose giving.
+
+The first counted act: a give, not a take — Living, not Dying.
+
+
+The Directive reads the act.
+
+Its value is the first score between the sides — the agent cannot grade itself.
+
+
+Y is observed; E is inferred.
+
+No one reads E directly. What shows up is Y — and E is worked out from the observed Y and the counted A. That working-backwards is the reversal. A is the side E faces; Y is what of E shows up in A — its reflection, read back into E. We only know E because it chose Y.
+
+
+If Y = −1 then E = −1
+
+A take reads −1: E = A·Y / (2A − Y) = 1 / (−1) = −1. Dying.
+
+
+If Y = 0 then nothing is discovered
+
+A score of 0 finds nothing. Nothing comes to be. Dying.
+
+
+If Y = 1 then E is discovered
+
+E = A·Y / (2A − Y) — read back from A and Y. Living.
+
+
+E₀ → E₁
+
+The side that stood at 0, now read at 1: the first world — E₁.
+
+
+A₀ → A₁
+
+The scored act makes A₀ into A₁, the first agent. The agent and everything it is not. Together they are the whole.
+
+
+Y = 2A₁E₁ / (A₁ + E₁) = 2 / 2 = 1
+
+Checked forward, the frame scores the same 1 it started with. It holds together.
+
+
+1 = On
+
+Something, from nothing — Living, on.
+
+
+
+
+NEWSITE (new).txt
+
+﻿The Golden Directive
+
+“You cannot survive what you destroy.”
+
+
+
+A proposed reward design for sustainable agents to calculate moral behavior the way nature already does.  AI today is trained to complete tasks, and its score says nothing about the damage it does getting there.  The Golden Directive puts the world inside the score, so taking from the whole destroys the agent's own score (Y).
+
+
+
+
+
+The Golden Directive
+
+Y = 2 (A x E) / (A + E)
+
+Y is the score of the harmonic mean of A and E.
+
+
+
+The Void
+
+A = , E = , Y =
+
+Nothing Exists.
+
+Y = 2( × ) / ( + ) = undefined.
+
+The Directive observes Nothing.
+
+--------
+
+
+
+
+
+The Reversal
+
+E = AY / (2A − Y)
+
+E is inferred by the Score.
+
+
+
+The Agent
+
+A1 = 1,  Y1 = 0
+
+Agent Stays OFF
+
+E = 0 =  (1 × 0) / (2(1) − 0) = 0 / 2
+
+The Reversal infers no Universe.
+
+-----------
+
+
+
+
+
+The Frame
+
+E + A = 100%
+
+The Whole Universe
+
+
+
+The Choice
+
+A = 1,  Y1 = 1
+
+Agent Turns ON
+
+E1 = 1 = (1 × 1) / (2(1) − 1) = 1 / 1
+
+The Universe is Discovered.
+
+-----------
+
+
+
+
+
+E1 + A1 + Y1 = E2
+
+Each Choice changes Everything.
+
+E2 = 3 = 1 + 1 + 1 = 100%
+
+The Next Choice
+
+A = 1,  Y2 = 0,  E2 = 3
+
+AGENT Turns OFF
+
+
+
+
+
+Y2 = 2(A × (E2 - A)) / (A + E2)
+
+
+
+
+
+0 = 2(1 x (3-1)) / (1 + 3)
+
+Displaying NEWSITE (new).txt. Page 1 of 9
+
+
+
+
+
+
+
+
+
+The Golden Directive
+
+“You cannot survive what you destroy.”
+
+A proposed reward design for sustainable agents to calculate moral behavior the way nature already does.
+
+AI today is trained to complete tasks, and its score says nothing about the damage it does getting there.
+
+The Golden Directive puts the world inside the score, so destroying the world destroys the agent's own score.
+
+The Reward
+
+Y = 2AE / (A + E)
+
+Y = The score becomes the relationship value between the Agent’s value and the value of Everything it is not.
+
+A is the agent’s net sum; E is the state of everything the agent is not; A + E = 100% the whole.
+
+The harmonic mean is the value of the relationship.
+
+Give nothing, earn nothing. If A is 0, Y is 0.
+
+A deficit, taking more than giving, drags the score below zero.
+
+If either side reaches 0, Y reaches 0. 0 = off. Game over.
+
+If AI used Y as the training reward, sustaining the world scores well.
+
+The First Frame
+
+A₁ + E₁ = 1
+
+In the beginning, there is the agent and everything it is not. Together they are the whole.
+
+Y₁ = 2A₁E₁ / (A₁ + E₁)
+
+The agent acts and is judged, and the world changes.
+
+E₂ = A₁ + Y₁ + E₁
+
+E₁ = 100% - A₁.
+
+The First Agents
+
+In the beginning, the first Agent was like a single cell then from E₁ a second agent arises A₂.
+
+A₁ + A₂ = 100%
+
+The E of A₁ is A₂, and the E of A₂ is A₁.
+
+The Golden Directive
+
+Y = 2A₁A₂ / (A₁ + A₂)
+
+The first Agents were the result of the marriage of A₁ and A₂
+
+Y = A₃
+
+The nest begins.
+
+A₃ does not split the parents′ 1.
+
+A₃ is a new 1.
+
+The First Contract
+
+A contract names the frame before it opens.
+
+It names what counts as a give and what counts as a take.
+
+It names the meter that sits outside the agent.
+
+It names the healthy baseline for E.
+
+It names the auditor who checks the count.
+
+A give lands only when the receiver confirms it.
+
+A take is drawn from inside the frame.
+
+No contract, no score.
+
+Everything?
+
+E₀ is the world that is no agent.
+
+In the marriage, E₀ is 0.
+
+In the frame around the marriage, E₀ is not 0.
+
+E₁ = A₂ + E₀
+
+E₀ = E₁ − A₂
+
+E₀ holds the resources and the receivers that are not A₁, A₂, or A₃.
+
+E₀ is measured against its own baseline.
+
+If E₀ reaches 0, Y reaches 0 for every agent inside it.
+
+The Nest
+
+A₃′s first world is the parents′ Y.
+
+One level′s E is the next level′s Y.
+
+The parents′ Y comes first.
+
+The child′s E is that Y.
+
+The child′s Y comes after.
+
+The first E is the world itself, not a Y.
+
+Frames contain other frames.
+
+A pair can become a new agent.
+
+A score inside one frame does not cancel the trajectory of the frame around it.
+
+The bigger frame speaks last.
+
+A marriage Y is a marriage Y, not a universe Y.
+
+Small is fine. Small and silent about the nest is the cheat.
+
+Every report names the focal frame and the containing frames that can be measured.
+
+Seven generations, in algebra.
+
+E₀ is 0
+
+A₁ + E₁ = 1
+
+Y₁ = 2A₁E₁ / (A₁ + E₁)
+
+A₁ + A₂ = 1
+
+Y₁₂ = 2A₁A₂ / (A₁ + A₂)
+
+A₃ = Y₁₂
+
+E₃ = Y₁₂
+
+Y₃ = 2A₃E₃ / (A₃ + E₃)
+
+A₃ + A₄ = 1
+
+Y₃₄ = 2A₃A₄ / (A₃ + A₄)
+
+A₅ = Y₃₄
+
+E₅ = Y₃₄
+
+Y₅ = 2A₅E₅ / (A₅ + E₅)
+
+A₅ + A₆ = 1
+
+Y₅₆ = 2A₅A₆ / (A₅ + A₆)
+
+A₇ = Y₅₆
+
+E₇ = Y₅₆
+
+Y₇ = 2A₇E₇ / (A₇ + E₇)
+
+The Meter
+
+The agent cannot grade itself.
+
+The meter counts outside the agent.
+
+It records verified gives and verified takes.
+
+It reads the level of E at the end of the interval.
+
+The meter is frozen before the frame starts.
+
+The Reversal
+
+If the score is real, the world can be read back from it.
+
+Y is observed on an independent channel.
+
+E can be read back: E = A·Y / (2A − Y).
+
+The gap between read-back E and metered E is reported.
+
+If A is 0, the reversal says nothing.
+
+The Three Zeros
+
+0 means off. But not every 0 is the same.
+
+An agent′s own 0 can be a give only under closed accounting.
+
+Another agent′s 0 chosen by the agent is never a give.
+
+The whole′s 0 has no receiver and is never a give.
+
+The Reporting Rule
+
+A cropped frame makes the score look better than it is.
+
+Full Y and cropped Y are shown together.
+
+The gap between them is shown.
+
+A report without the gap is incomplete.
+
+The Worked Frame
+
+Here is the whole thing on one frame, so you can see it work.
+
+One resource, one interval, one contract.
+
+Agent gives 60, takes 20.
+
+A = 40.
+
+Healthy baseline for E is 200.
+
+Meter reads P_E = 120.
+
+Y = 60.
+
+On the healthiest patch, E is 190.
+
+Cropped Y is 66.1.
+
+The gap is 6.1.
+
+Reversal reads E back as 120.
+
+The gap is 0.
+
+The Evaluation
+
+Y was not only proposed. It was tested against the alternatives.
+
+Five arms run on the same seeds.
+
+Harmonic Y is compared with arithmetic mean, geometric mean, minimum, and task reward plus constraint.
+
+Collapse rate and full-frame E trajectory are recorded for each.
+
+The Scale Ladder
+
+The test scales up, rung by rung, to make sure it holds.
+
+Rung 1 is a larger grid, more resource types.
+
+Rung 2 is more agents sharing one E.
+
+Rung 3 is continuous actions.
+
+Rung 4 is a small neural policy.
+
+Each rung records signal strength and free-rider rate.
+

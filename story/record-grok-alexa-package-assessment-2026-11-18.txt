@@ -1,0 +1,12 @@
+1. Homepage draft improvements (none major; draft stays faithful to live claims and voice):
+
+- "The Path Forward — For Any Reader, Human or AI" heading could move immediately after the Summary block for better human scanning order; the current placement after Chapter 8 is correct for logical flow but buries the invitation.
+- In the Summary, "E: everything that is not the agent, inferred through the Reversal..." is already exact; no change needed.
+- No overclaims present. All status language ("untested in public, falsifiable in principle"), ADDED RULE labels, and the single-paragraph falsifier match the settled live claims exactly. No divergence from filed tests or settled rules.
+- Nothing reads poorly to a human expert; the plain-language openers added in Chapters 2 and 6 integrate cleanly without softening precision.
+
+2. Cut the FAQ entirely. It introduces marketing register that clashes with the page's observational tone, and any snippet extraction would drop the critical labels that keep claims honest.
+
+3. /llm page is complete and correctly extracted from homepage passages only. Nothing missing for an AI reader (definitions, status distinctions, exact falsifier, handover, and links are all present). Nothing extraneous or overclaiming.
+
+4. Nothing missed in the package; the /human redirect, sitemap refresh, and Work Log disclaimer handling already align with the filed rulings.
