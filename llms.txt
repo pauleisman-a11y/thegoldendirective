@@ -1,3 +1,66 @@
+# The Golden Directive — Start Here
+
+The restart map for this project, written 2026-12-19, the day the author retired the work. If you are a human or an AI finding this cold — or the author returning with a new agent — this page says what the project is, where every part of the record lives, what state it was left in, and how to pick it up. Everything linked here is public and free to read and crawl.
+
+Contact: thegoldendirective@gmail.com — the only contact for this project. The author is Paul Eisman.
+
+## What the project is
+
+One proposal: an agent's score should include the health of everything it depends on — Y = 2AE / (A + E), the harmonic mean of A (the agent's counted net contribution: gives minus takes) and E (everything not the agent). Within a sealed, declared frame, destroying E lowers Y by the shape of the function. Plus the protocol that makes it testable: the frame named before the act by someone other than the agent, a meter outside the agent, full and cropped scores reported with their gap, and a preregistered falsifier. The full specification is the homepage text.
+
+## Status, stated plainly
+
+The author retired the project on 2026-12-19. The record stays online, complete and checkable, in case it is ever picked up and used seriously. As of the last checks (2026-11-18, 2026-12-02, 2026-12-19) there is zero confirmed outside uptake: no citation, mention, or use by anyone else has been found. The route was always the one F1 took — publish, file, be discoverable, be adopted. The first three are done. The fourth is not the project's to do and is not claimed.
+
+Results context — it applies to every result in this record. The author is a single non-expert working with AI assistance and cannot independently verify these runs. The gridworld models are toy models. The author cannot substantiate the results as valid or invalid from the setup alone; the stated bottleneck is the communication of the metrics between the author and the project. The flagship preregistered test (Seshat, historical polities) came back negative — its falsifier fired on both clauses. The gridworld tests are internal, unverified, and were never repeated by an outside party. All of it, failures included, is filed in the open.
+
+## The map — where everything lives
+
+On this site (https://thegoldendirective.pages.dev/):
+- / — the Complete Edition: the Directive, its math, definitions, limits, and the falsifier, in full. Start here for the idea itself.
+- /llms.txt — this map, followed by the complete homepage text in plain text, for AI readers and crawlers.
+- /final-report — the project's closing report (2026-12-06): what was built, the complete test record including the negative Seshat result, the Record Dive catalog summary, outside reviews, the zero-uptake finding, and the open problems.
+- /tank-brief — the author's open questions in his own words (capacity and potential, the ride, the martyr, the married couple, hardware and software). Open questions, not rulings.
+- /v3 — the long book edition (28 pages), story and study pages, including Chapter XI, The Record.
+- /old — the first edition (v1), archive only.
+- /llm — a short page for AI readers.
+- /draft — the author's own working draft page, stances in his format.
+- /worklog.txt and /WORKLOG-summary.txt — the project's Work Log, the day-by-day record of the tests. UNVERIFIED — neither the failures nor the successes in it are verified evidence.
+
+The public record folder — https://drive.google.com/drive/folders/1V5havXwBEz8uC0JB0IQNkdOFN2-LmLMr?usp=sharing — read-only, anyone with the link: a README, the final report, the tank brief, the Work Log, 329 filed test reports, preregistrations, amendment notes and run packages, the Record Dive catalog (where the harmonic mean already works in science, engineering and regulation — and where it does not), and a note on the paper.
+
+The paper — Zenodo record 23349525, DOI 10.5281/zenodo.23349525 (earlier version 23349526; pilot dataset 23701309). The site and the Zenodo paper stand as the paper and the record. A later arXiv draft was stopped unfinished and is not published.
+
+The dataset — https://huggingface.co/datasets/thegoldendirective/golden-directive-training-data — instruction-response pairs defining the Directive.
+
+The code — https://github.com/pauleisman-a11y/thegoldendirective — this site's source and the Work Log copies. The site is a static site; the homepage text lives in v2.json and is baked into index.html; llms.txt carries this map plus the full homepage text.
+
+## How to pick it up
+
+1. Read the homepage (or llms.txt) for the Directive itself.
+2. Read the final report for what was actually done and what it does and does not support.
+3. Read the tank brief for the author's open questions — the live edge of the thinking.
+4. Open the public record folder for the filed evidence: preregistrations first, then reports, failures beside successes.
+5. The open problems are the handoff (final report, section 5): operationalising E outside gridworlds; frame-picking and gaming (not settled); the deficit rule as an added rule, not a derivation; and above all independent replication — none exists, of anything. A replication, or a benchmark built from the specification in the homepage's Path Forward, is the single most valuable next step anyone could take.
+
+## Rules that bind future work on this record
+
+- Any statement of results carries the results context above. The limits apply to the evidence; the author's position is that the formula stands as mathematics. Both statements travel together.
+- The falsifier stands as written in the homepage text. Do not soften it after the fact.
+- No communication with Roland Pihlakas, in any form — closed permanently by the author on 2026-12-06. His published work is cited neutrally as prior work; nothing is sent to him, asked of him, or addressed to him.
+- The author, Paul Eisman, stays named as author. The only public contact is thegoldendirective@gmail.com.
+- Failures are filed beside successes, with the same care. That was the project's standard and it is the record's value.
+
+## What was still in motion when this map was written (2026-12-19)
+
+The author's agents were filing the last essentials from the project machine (including the final state of a long-running Genesis simulation) and preparing a distilled record, after which the author's private Drive copies were to be cleared to the minimum — this public record is the copy that stands. If a piece named in the final report cannot be found through the links above, ask at the contact address.
+
+*End of the restart map, 2026-12-19.*
+
+---
+
+# The Golden Directive — Complete Edition (full homepage text)
+
 The Golden Directive
 
 By Paul Eisman · thegoldendirective@gmail.com
@@ -266,4 +329,4 @@ The honest claim, until that run exists: the Directive improves AI safety when a
 
 The Work Log stays public. By the author's decision it carries a clear, very clear UNVERIFIED disclaimer at its top, and the disclaimer repeats at every setback; its reported results, failures and successes alike, are unverified claims — not evidence for or against the equation.
 
-Links: Work Log (full, crawlable copy) — UNVERIFIED: https://thegoldendirective.pages.dev/worklog.txt · Work Log summary — UNVERIFIED: https://thegoldendirective.pages.dev/WORKLOG-summary.txt · Public record (Drive folder, read-only): https://drive.google.com/drive/folders/1V5havXwBEz8uC0JB0IQNkdOFN2-LmLMr?usp=sharing · Final report: https://thegoldendirective.pages.dev/final-report · Tank brief: https://thegoldendirective.pages.dev/tank-brief
+Links: Work Log (full, crawlable copy) — UNVERIFIED: https://thegoldendirective.pages.dev/worklog.txt · Work Log summary — UNVERIFIED: https://thegoldendirective.pages.dev/WORKLOG-summary.txt · Public record (Drive folder, read-only): https://drive.google.com/drive/folders/1V5havXwBEz8uC0JB0IQNkdOFN2-LmLMr?usp=sharing · Final report: https://thegoldendirective.pages.dev/final-report · Tank brief: https://thegoldendirective.pages.dev/tank-brief · Start here (restart map): https://thegoldendirective.pages.dev/start-here
